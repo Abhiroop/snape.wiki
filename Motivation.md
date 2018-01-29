@@ -11,16 +11,3 @@ And we can copy a lot of optimizations from the Spark scheduler.
 
 
 One of the major motivations is to give data scientists a chance to parallize their workload for free in a language with static gurantees. The aim is also to create a thin python like DSL for layman programmers. Haskell's laziness gives huge gains within single machine systems. We prncipally have to make sure that the task distribution is fair and faul tolerant, the rest is handled by the other libraries.
-
-
-Initial ROADMAP
-1. Build a centralized scheduler with n workers which is monitored by the central scheduler. The central scheduler is the SPOF.
-2. Build a graph specification or an IR to which all the haskell functions are decomposed to.
-3. Allow work stealing between workers.
-4. Allow for ordering and constraints among tasks.
-
-Further ROADMAP
-1. Decentralized scheduler.
-2. Allow GPU and other backends.
-3. Integrate with repa, frames(data frame in Haskell)
-4. Optimizations.
