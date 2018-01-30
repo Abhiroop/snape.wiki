@@ -5,7 +5,7 @@ Initial
 4. Allow for ordering and constraints among tasks.
 
 Further
-1. Decentralized scheduler. This would evolve the state graph replication hence consensus. Time consuming.
+1. Decentralized scheduler. This would involve the state graph replication hence consensus. Time consuming.
 2. Allow GPU and other backends.
 3. Integrate with repa, frames(data frame in Haskell)
 4. Optimizations.
