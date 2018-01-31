@@ -1,5 +1,5 @@
 
-The principal motivation of the project is to take the pricipal data structures of
+The principal motivation of the project is to take the central data structures of
 
 1. Repa(Numeric computations) https://hackage.haskell.org/package/repa
 2. Hmatrix(Linear algebra) https://hackage.haskell.org/package/hmatrix
