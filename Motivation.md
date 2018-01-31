@@ -20,6 +20,6 @@ It attempts to port something like http://dask.pydata.org/en/latest/ to the Hask
 Projects like Dask make the default assumption of side effect free pure functions to enable the parallelizing, however we get most of that for free in Haskell. The principal lacking component is a distributed scheduler.
 And we can copy a lot of optimizations from the Spark scheduler.
 
-One of the major motivations is to give data scientists a chance to parallize their workload for free in a language with static gurantees. The aim is also to create a thin python like DSL for layman programmers. Haskell's laziness gives huge gains within single machine systems. We prncipally have to make sure that the task distribution is fair and faul tolerant, the rest is handled by the other libraries.
+One of the major motivations is to give data scientists a chance to parallize their workload for free in a language with static gurantees. The aim is also to create a thin python like DSL for laymen and non-programmers. Haskell's laziness gives huge gains within single machine systems. We prncipally have to make sure that the task distribution is fair and faul tolerant, the rest is handled by the other libraries.
 
 [1] https://github.com/Gabriel439/post-rfc/blob/master/sotu.md#distributed-programming
